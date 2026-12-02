@@ -2,7 +2,7 @@
 
 > **Showcase Repository:** To comply with EPITA's anti-plagiarism regulations, the raw source code of this project is kept private. This repository serves as an architectural showcase documenting the neural network design, the image processing pipeline, and the solver logic.
 
-## 📖 Project Context
+## Project Context
 
 **OCR Word Search Solver** is a second-year engineering project developed at EPITA. The objective was to build a complete Optical Character Recognition (OCR) software from scratch in C to automatically read and solve word search grids from images.
 
@@ -13,7 +13,7 @@
 - Highlighted the found words directly on the original image.
 - Collaborated with the neural network developer by providing the processed matrices for neural network recognition.
 
-## 🏗️ Technical Architecture & Features
+## Technical Architecture & Features
 
 The project is structured around a classic OCR pipeline, entirely developed without external computer vision or machine learning libraries (except for basic UI/Image loading).
 
@@ -33,7 +33,7 @@ To recognize the extracted characters, I built a Multi-Layer Perceptron (MLP) en
 * **Graphical Interface:** A fluid UI allows users to intuitively load an image, visualize the processing steps (binarization, grid detection), and display the solved puzzle.
 * **Showcase Website:** A dedicated companion website was developed to present the project, the team, and the underlying technology.
 
-## 🎯 Demonstration (Computer Vision Pipeline)
+## Demonstration (Computer Vision Pipeline)
 
 The engine processes raw images through a strict computer vision pipeline before feeding the extracted characters to the Neural Network.
 
@@ -45,12 +45,12 @@ The engine processes raw images through a strict computer vision pipeline before
 |:---:|:---:|:---:|
 | <img src="img/step4.jpg" width="250" alt="Auto-rotate"> | <img src="img/step5.jpg" width="250" alt="Detect Components"> | <img src="img/step6.jpg" width="250" alt="Resolution"> |
 
-## 🌐 Project Website (French)
+## Project Website (French)
 You can learn more about the development process on our dedicated project website:
 [*(OCR Word Search Solver Website)*](https://projet-ocr.netlify.app/)
 
 
-## 👥 Contributors
+## Contributors
 
 This project was developed by a team of 3 EPITA engineering students.
 
@@ -80,4 +80,4 @@ This project was developed by a team of 3 EPITA engineering students.
 </div>
 
 ---
-**🛠️ Technologies:** C, GTK3, Make, Bash, Git.
+**Technologies:** C, GTK3, Make, Bash, Git.
